@@ -1,0 +1,11 @@
+id,as_a,i_want,so_that,acceptance_example_1,acceptance_example_2,notes
+FR1,data analyst,to count documents where a field equals a value,I can build quick summaries,"db with 3 docs age=30, 2 docs age=40 -> count(age,30)==3","empty table -> 0",uses existing query API
+FR2,app developer,to fetch the N most recent documents by a timestamp field,I can show a recent-items list,"5 docs with ts 1..5, N=2 -> ts 5,4","N larger than table -> all docs",
+FR3,,,,,,
+FR4,,,,,,
+FR5,,,,,,
+FR6,,,,,,
+FR7,,,,,,
+FR8,,,,,,
+FR9,,,,,,
+FR10,,,,,,

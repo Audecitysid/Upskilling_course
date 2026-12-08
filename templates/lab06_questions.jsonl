@@ -1,0 +1,15 @@
+{"id": "L1", "kind": "lookup", "question": "Which lesson file explains function calling?", "expected": "<file name>", "how_computed": "read the docs", "scoring": "exact file name"}
+{"id": "L2", "kind": "lookup", "question": "<question answerable from one docs file>", "expected": "<answer>", "how_computed": "read <file>", "scoring": "exact | contains"}
+{"id": "L3", "kind": "lookup", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "L4", "kind": "lookup", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "L5", "kind": "lookup", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "C1", "kind": "calculation", "question": "What is the total 'Total Spent' for item Coffee paid by Cash? Ignore rows with ERROR/UNKNOWN/blank values.", "expected": "<number, 2 dp>", "how_computed": "pandas: filter Item=='Coffee' & Payment Method=='Cash', coerce numeric, drop NaN, sum", "scoring": "abs diff <= 0.01"}
+{"id": "C2", "kind": "calculation", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "C3", "kind": "calculation", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "C4", "kind": "calculation", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "C5", "kind": "calculation", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "X1", "kind": "cross_file", "question": "<needs one docs file AND the CSV, or two docs files>", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "X2", "kind": "cross_file", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "X3", "kind": "cross_file", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "X4", "kind": "cross_file", "question": "", "expected": "", "how_computed": "", "scoring": ""}
+{"id": "X5", "kind": "cross_file", "question": "", "expected": "", "how_computed": "", "scoring": ""}
