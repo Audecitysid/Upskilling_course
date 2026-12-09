@@ -87,8 +87,7 @@ durable_forge/
 ├─ docker-compose.yml   (api, worker, redis, db)
 ├─ app/... worker/... sweeper.py
 ├─ CHAOS_TEST.md        # commands, timestamps, screenshots/log excerpts
-├─ tests/
-└─ SELF_REVIEW.md       # include a comparison table: in-process vs durable (restart-safe? multi-worker? cancel? retry?)
+└─ tests/
 ```
 
 **Acceptance criteria**
@@ -221,8 +220,7 @@ tiered/
 ├─ tiered/{header_mapper.py, matcher.py, tiebreaker.py, resolver.py}
 ├─ out/{mapped.jsonl, matches.jsonl, quarantine.jsonl, verbatim.jsonl}
 ├─ eval.py  REPORT.md   # accuracy, calls per tier, confusion table, cost comparison
-├─ tests/
-└─ SELF_REVIEW.md
+└─ tests/
 ```
 
 **Acceptance criteria**
@@ -349,8 +347,7 @@ mini_forge/ (updated)
 ├─ schemas/*.json
 ├─ mini_forge/{audit.py, gates.py, report.py, diff.py}
 ├─ examples/csv_cleaner/ (with verbatim lane)
-├─ CN09_REPRODUCTION.md
-└─ SELF_REVIEW.md
+└─ CN09_REPRODUCTION.md
 ```
 
 **Acceptance criteria**
@@ -493,8 +490,7 @@ When different components own different errors, classify each error first: which
 repair_loop/
 ├─ repair/{loop.py, guards.py, diagnostics.py, xref_check.py, config.yaml}
 ├─ tests/test_guards_adversarial.py   # one test per cheating strategy
-├─ runs/<id>/round_N.json
-└─ SELF_REVIEW.md
+└─ runs/<id>/round_N.json
 ```
 
 **Acceptance criteria**
@@ -612,8 +608,7 @@ Metadata generation runs in registered background threads. Before the task compl
 evidence2code/
 ├─ capture/   graph/   chunking/   generate/   postprocess/   index/
 ├─ out/{canonical_graph.json, classes/, index.json}
-├─ tests/  (incl. a vision mock returning confidence 0.65 → element NOT added)
-└─ SELF_REVIEW.md
+└─ tests/  (incl. a vision mock returning confidence 0.65 → element NOT added)
 ```
 
 **Acceptance criteria**
@@ -735,8 +730,7 @@ mini_supervisor/
 ├─ pipeline/{sanitize.py, index.py, author.py, plan.py, augment.py, write.py, audits.py}
 ├─ out/<task_id>/...   (all artifacts)
 ├─ COMPARISON.md
-├─ tests/
-└─ SELF_REVIEW.md
+└─ tests/
 ```
 
 **Acceptance criteria**
@@ -885,8 +879,7 @@ mini_forge_project/
 ├─ out/<task_id>/{artifacts..., warnings.md, deliverable.zip}
 ├─ LIFE_OF_A_RECORD.md   # one record traced through every stage
 ├─ ARCHITECTURE.md       # stage map + three lanes diagram + LLM-call map
-├─ tests/
-└─ SELF_REVIEW.md
+└─ tests/
 ```
 
 **Acceptance criteria**

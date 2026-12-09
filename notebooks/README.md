@@ -36,4 +36,4 @@ Each notebook downloads its public data into `data/` on first run and reuses it 
 - The notebooks are **offline-friendly**: download cells fail with a clear message and the manual URL, and any model call is optional.
 - Every notebook ends with a short **Your turn** section and a **model answer** you open only after doing the work.
 - They use the same public datasets as the labs. See the [Datasets Guide](../guides/datasets.md) for licences, download commands and alternatives.
-- If a notebook and a chapter disagree, the chapter is authoritative; please open an issue or note it in `SELF_REVIEW.md`.
+- If a notebook and a chapter disagree, the chapter is authoritative; please open an issue.

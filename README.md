@@ -1,8 +1,8 @@
 # Building Production Agentic AI Systems
 
-A self-paced course for **intermediate Python developers** who are new to LLMs and agents. You will start from a single LLM call and finish by shipping your own **production-style agentic system** that is secure, tested, evaluated and observable.
+A self-paced course for developers new to LLMs and agents. You will start from a single LLM call and finish by shipping your own **production-style agentic system** that is secure, tested, evaluated and observable.
 
-The course is **domain-agnostic**. It draws its patterns from a real platform of agents that automated software test engineering, but you never need test-automation skills, and your capstone can be in any field.
+The course is domain-agnostic. It draws its patterns from a real platform of agents that automated software test engineering, but you never need test-automation skills, and your capstone can be in any field.
 
 ---
 
@@ -22,9 +22,8 @@ Every chapter follows the same path:
 **Times (⏱)** are given only for workshops and quizzes, and they are approximate. Go at your own pace.
 
 **Grading yourself.** There is no instructor grading. You assess every lab yourself:
-1. Run the tests.
-2. Tick the acceptance checklist.
-3. Have two LLMs review your code against a rubric.
+1. Tick the acceptance checklist.
+2. Have two LLMs review your code against a rubric.
 
 Follow the **[Self-Assessment Guide](./guides/self_assessment_guide.md)**. Free model options are listed there.
 
@@ -56,10 +55,25 @@ Your labs build on each other into one system:
 
 ---
 
+## 🚀 Start here
+
+**Begin with [Chapter 1: Orientation](./chapters/part_A_foundations.md#chapter-1-orientation--what-you-will-build-and-how)** in `part_A_foundations.md`.
+
+That chapter walks you through:
+1. What this course teaches (the three case-study agents)
+2. How the chapter structure works (Topics → Workshop → Lab → Practice → Review → Quiz)
+3. **Environment setup** (topic 1.5): Python 3.12+, uv, VS Code, Git, and an LLM (free tier or local Ollama)
+4. A first lab: a provider-agnostic CLI (`hello_llm`) you'll reuse throughout the course
+
+> The labs build sequentially — each one adds to the system you'll ship in the capstone. Do them in order.
+
+---
+
 ## Before you start
 
 **Prerequisites**
-- Comfortable with Python: functions, classes, modules, virtual environments.
+- **Python:** functions, classes, modules, virtual environments.  
+  *Not there yet?* Start with [freeCodeCamp's Python curriculum (v9)](https://www.freecodecamp.org/learn/python-v9/) — free, interactive, and covers exactly what you need.
 - Basic REST/HTTP.
 - Basic Git.
 
@@ -70,7 +84,7 @@ Your labs build on each other into one system:
 **Rules for using AI while you learn**
 - Use AI assistants to *explain* and to *review*.
 - Write the lab solutions yourself, and be able to explain every line.
-- Note any AI help in your `SELF_REVIEW.md`.
+- Note any AI help in your lab notes.
 
 ---
 
@@ -82,7 +96,7 @@ Your labs build on each other into one system:
 | [notebooks/](./notebooks/README.md) | Short, runnable course workshops that support the chapters |
 | [guides/](./guides/) | The self-assessment guide and the datasets guide |
 | [assessments/](./assessments/README.md) | A quiz, coding word problems and book-inspired exercises for every chapter, **with answer keys at the end of each file** |
-| [templates/](./templates/README.md) | `SELF_REVIEW.md`, the Domain Analysis Canvas, lab templates, the peer-review form and the post-mortem template |
+| [templates/](./templates/README.md) | Domain Analysis Canvas, lab templates, the peer-review form and the post-mortem template |
 | [additional_notes_and_case_studies/](./additional_notes_and_case_studies/README.md) | 15 Case Notes and 15 Algorithm Notes from a real production system. They are anonymized and contain pseudocode and design decisions, not source code |
 | [research/](./research/) | The surveys of existing courses and practice platforms that this course is built on |
 

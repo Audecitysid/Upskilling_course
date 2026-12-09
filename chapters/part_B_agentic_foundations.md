@@ -132,8 +132,7 @@ email_workflows/
 ├─ workflows/{classify.py, route.py, reply.py, issue_report.py, vote.py, pipeline.py}
 ├─ eval.py   eval_results/*.json
 ├─ DESIGN.md
-├─ tests/
-└─ SELF_REVIEW.md
+└─ tests/
 ```
 
 **Acceptance criteria**
@@ -290,8 +289,7 @@ scratch_agent/
 ├─ agent/{tools.py, schemas.py, loop.py, guards.py}
 ├─ traces/              # one JSON per run
 ├─ eval.py  eval_results.json
-├─ tests/{test_tools.py, test_loop_fake_llm.py}
-└─ SELF_REVIEW.md
+└─ tests/{test_tools.py, test_loop_fake_llm.py}
 ```
 
 **Acceptance criteria**
@@ -419,8 +417,7 @@ sql_reflect/
 ├─ sqlagent/{generate.py, execute.py, reflect.py, plan.py, guards.py}
 ├─ eval.py   eval_results/{baseline,reflect,plan}.json
 ├─ ERROR_ANALYSIS.md     # failure categories + counts + recommendation
-├─ tests/
-└─ SELF_REVIEW.md
+└─ tests/
 ```
 
 **Acceptance criteria**
@@ -552,8 +549,7 @@ framework_compare/
 ├─ scratch/ (copied from Lab 6)   langchain_version/   alt_version/
 ├─ telemetry/*.jsonl
 ├─ eval_results/{scratch,langchain,alt}.json
-├─ FRAMEWORK_DECISION.md
-└─ SELF_REVIEW.md
+└─ FRAMEWORK_DECISION.md
 ```
 
 **Acceptance criteria**
@@ -669,8 +665,7 @@ Put a phase into a **subgraph** to keep it testable. Use `Send` to run one node 
 supervisor_graph/
 ├─ graph/{state.py, nodes.py, router.py, build.py}
 ├─ tests/test_router.py    # one test per branch
-├─ RESUME_DEMO.md          # commands + output showing resume after kill
-└─ SELF_REVIEW.md
+└─ RESUME_DEMO.md          # commands + output showing resume after kill
 ```
 
 **Acceptance criteria**
@@ -814,8 +809,7 @@ architecture_zoo/
 ├─ shared/{tools.py, gate.py, rubric.py}
 ├─ chain/   supervisor/   evaluator_optimizer/
 ├─ results.csv
-├─ ARCHITECTURE_MEMO.md
-└─ SELF_REVIEW.md
+└─ ARCHITECTURE_MEMO.md
 ```
 
 **Acceptance criteria**
@@ -966,8 +960,7 @@ mcp_lab/
 ├─ client/agent.py
 ├─ data/tinydb/ (cloned)   api_index.json
 ├─ results/grounding_comparison.csv
-├─ tests/
-└─ SELF_REVIEW.md
+└─ tests/
 ```
 
 **Acceptance criteria**
@@ -1092,8 +1085,7 @@ mini_forge/
 ├─ examples/{csv_cleaner/, doc_qa/}
 ├─ tests/   (≥ 25 tests, incl. offline mode, a crashing stage, schema-version mismatch, replay)
 ├─ README.md   (architecture diagram + quickstart)
-├─ DEMO.mp4 or DEMO.md (≤ 5 min / screenshots)
-└─ SELF_REVIEW.md
+└─ DEMO.mp4 or DEMO.md (≤ 5 min / screenshots)
 ```
 
 **Acceptance criteria**

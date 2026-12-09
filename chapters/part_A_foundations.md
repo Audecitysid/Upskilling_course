@@ -240,8 +240,7 @@ Agents ingest user uploads, so treat every path as hostile:
 ```
 resilience_kit/
 ├─ resilience_kit/{decorators.py, timing.py, archives.py, settings.py, store.py}
-├─ tests/{test_decorators.py, test_timing.py, test_archives.py, test_settings.py, test_store.py}
-└─ SELF_REVIEW.md
+└─ tests/{test_decorators.py, test_timing.py, test_archives.py, test_settings.py, test_store.py}
 ```
 
 **Acceptance criteria**
@@ -383,8 +382,7 @@ Clients can poll, or receive pushed updates through **Server-Sent Events (SSE)**
 task_service/
 ├─ app/{main.py, routes.py, service.py, repository.py, models.py, worker.py}
 ├─ tests/{test_api.py, test_service.py}
-├─ data/            # git-ignored
-└─ SELF_REVIEW.md
+└─ data/            # git-ignored
 ```
 
 **Acceptance criteria**
@@ -556,8 +554,7 @@ reliable_extractor/
 ├─ extractor/{models.py, llm.py, rules.py, pipeline.py, prompts/v1.txt, prompts/v2.txt}
 ├─ eval.py
 ├─ eval_results/{run_v1.json, run_v2.json}
-├─ tests/test_pipeline.py
-└─ SELF_REVIEW.md          # include the v1 vs v2 comparison table
+└─ tests/test_pipeline.py
 ```
 
 **Acceptance criteria**

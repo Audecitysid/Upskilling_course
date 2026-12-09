@@ -119,8 +119,7 @@ domain_analysis/
 ├─ canvas_invoices.md
 ├─ canvas_iac.md
 ├─ canvas_capstone.md
-├─ capstone_examples/ (10 files or one JSONL)
-└─ SELF_REVIEW.md
+└─ capstone_examples/ (10 files or one JSONL)
 ```
 
 **Acceptance criteria**
@@ -213,7 +212,7 @@ Generated tests are assembled into a project and **compiled**. Compilation prove
   Annotate one test case: which parts become Gherkin steps, which become page-object methods, and which become assertions? ⏱ ≈ 1 h
 
 ### 🧪 Lab 13b
-- Fill in the Domain Analysis Canvas for "AI-generated test automation". Then compare it with [CN06](../additional_notes_and_case_studies/CN06_good_first_domain.md) and note any differences in your `SELF_REVIEW.md`.
+- Fill in the Domain Analysis Canvas for "AI-generated test automation". Then compare it with [CN06](../additional_notes_and_case_studies/CN06_good_first_domain.md) and note any differences.
 
 ### ✅ Quiz
 - Course assessment, Chapter 13b: [quiz, coding problems and book exercises](../assessments/ch13b_test_automation_briefing.md), with answers at the end of the file: 10 reading-comprehension questions on the public examples from the workshop. ⏱ 15 min

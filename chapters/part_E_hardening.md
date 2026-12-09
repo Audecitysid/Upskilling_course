@@ -116,8 +116,7 @@ Run generated code in sandboxes or containers with no network (or an allow-list)
 security/
 ├─ THREAT_MODEL.md
 ├─ injection_tests/{inputs/, test_injection.py, RESULTS.md}
-├─ ci/ (gitleaks, pip-audit, bandit steps)
-└─ SELF_REVIEW.md
+└─ ci/ (gitleaks, pip-audit, bandit steps)
 ```
 
 **Acceptance criteria**
@@ -279,7 +278,6 @@ Preservation rate, resolution rate and verifier pass rate are eval metrics. Unit
 tests/{unit/, contract/, snapshot/, property/, graph/, llm_fakes/}
 evals/{dataset.jsonl, criteria.md, error_analysis.md, judge_prompt_v1.txt, judge_agreement.md, run_eval.py}
 .github/workflows/{ci.yml, eval.yml}
-SELF_REVIEW.md
 ```
 
 **Acceptance criteria**
@@ -424,7 +422,6 @@ Page a human only for things that need action now. Everything else goes on a das
 ops/{otel_setup.py, logging_config.py, metrics.py, dashboard.(json|md), alerts.yaml, RUNBOOK.md}
 Dockerfile.api   Dockerfile.worker   docker-compose.yml
 DRILL.md   # screenshots/log of the alert firing
-SELF_REVIEW.md
 ```
 
 **Acceptance criteria**
