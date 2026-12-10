@@ -1126,4 +1126,4 @@ mini_forge/
 
 ### ✅ Quiz
 - Course assessment, Chapter 12: [quiz, coding problems and book exercises](../assessments/ch12_base_framework.md), with answers at the end of the file (framework design). ⏱ 25 min
-- **Milestone gate.** Your Lab 12 self-assessment result must be *Complete* before you start Part D.
+- **Milestone gate.** Before you start Part D, every acceptance criterion for Lab 12 must be ✅ and your self-assessment must show no verified FAIL on G1, G2 or G4.

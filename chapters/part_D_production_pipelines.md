@@ -86,7 +86,7 @@ Sometimes you can't create the "right" table or service, because of quotas or ap
 durable_forge/
 ├─ docker-compose.yml   (api, worker, redis, db)
 ├─ app/... worker/... sweeper.py
-├─ CHAOS_TEST.md        # commands, timestamps, screenshots/log excerpts
+├─ CHAOS_TEST.md        # chaos commands, timestamps, log excerpts + a comparison table: in-process vs durable (restart-safe? multi-worker? cancel? retry?)
 └─ tests/
 ```
 
@@ -186,7 +186,7 @@ With the LLM unavailable, the whole pipeline must still run and produce a lower-
 - 📂 [CN02, Making LLM JSON trustworthy](../additional_notes_and_case_studies/CN02_trustworthy_llm_json.md) ("Lazy LLM initialization")
 
 ### 🛠 Workshop
-- **Course notebook "Column Mapper in Three Tiers"**: using the Abt-Buy CSVs with the columns renamed and title rows added (see [datasets guide](../guides/datasets.md#abt-buy-lab-15)), map messy headers to a canonical schema. Use aliases first, then RapidFuzz, then an LLM fallback, and log which tier resolved each column. ⏱ ≈ 1.5 h
+- **Course notebook "Column Mapper in Three Tiers"** *(coming soon — see [notebooks/README.md](../notebooks/README.md))*: using the Abt-Buy CSVs with the columns renamed and title rows added (see [datasets guide](../guides/datasets.md#abt-buy-lab-15)), map messy headers to a canonical schema. Use aliases first, then RapidFuzz, then an LLM fallback, and log which tier resolved each column. ⏱ ≈ 1.5 h
 - **Read and annotate [ALG03](../additional_notes_and_case_studies/ALG03_contract_grounding_scoring.md).** Hand-score five example matches on paper before coding. ⏱ ≈ 45 min
 
 ### 🧪 Lab 15: "Tiered Extractor and Matcher" (spec: ALG02 + ALG03 + ALG05)
@@ -322,7 +322,7 @@ Intermediate files grow quickly. Define retention: delete them after N days, kee
 
 ### 🛠 Workshop
 - **JSON Schema tutorial** (link above), then validate your mini-forge artifacts with `jsonschema`: https://python-jsonschema.readthedocs.io/. ⏱ ≈ 1.5 h
-- **Course notebook "Replay from Stage N"**: load the artifacts from a failed run, patch one stage, re-run downstream only, and diff the outputs. ⏱ ≈ 1 h
+- **Course notebook "Replay from Stage N"** *(coming soon — see [notebooks/README.md](../notebooks/README.md))*: load the artifacts from a failed run, patch one stage, re-run downstream only, and diff the outputs. ⏱ ≈ 1 h
 
 ### 🧪 Lab 16: "Honest Pipeline" (spec: ALG15 sections 4–7 + ALG09)
 
@@ -456,7 +456,7 @@ When different components own different errors, classify each error first: which
 - 📂 [ALG13, Supervisor router and error classification](../additional_notes_and_case_studies/ALG13_supervisor_router.md) (section "Error classification")
 
 ### 🛠 Workshop
-- **Course notebook "Repair Loop with Guards"**: generate a Python module from a spec, run `mypy` and `pytest`, then repair. Add the guards one at a time and watch each failure mode disappear. ⏱ ≈ 2 h
+- **Course notebook "Repair Loop with Guards"** *(coming soon — see [notebooks/README.md](../notebooks/README.md))*: generate a Python module from a spec, run `mypy` and `pytest`, then repair. Add the guards one at a time and watch each failure mode disappear. ⏱ ≈ 2 h
 - **Stanford CS329Z lecture** (above), with notes on the agent–computer interface. ⏱ ≈ 1.5 h
 
 ### 🧪 Lab 17: "Guarded Repair Loop" (spec: ALG10 + ALG08)
@@ -586,7 +586,7 @@ Metadata generation runs in registered background threads. Before the task compl
 
 ### 🛠 Workshop
 - **Playwright Python tutorial**: capture HTML and full-page screenshots of the public practice site **Sauce Demo** (https://www.saucedemo.com/): the login, inventory and cart pages. ⏱ ≈ 1.5 h
-- **Course notebook "HTML → Canonical Element Graph"**: clean, chunk and harvest stable selectors deterministically. ⏱ ≈ 1.5 h
+- **Course notebook "HTML → Canonical Element Graph"** *(coming soon — see [notebooks/README.md](../notebooks/README.md))*: clean, chunk and harvest stable selectors deterministically. ⏱ ≈ 1.5 h
 
 ### 🧪 Lab 18: "Mini Evidence-to-Code" (spec: ALG11 + ALG12)
 
@@ -843,7 +843,7 @@ When a machine-readable spec exists, deterministic generators (no LLM) are a str
 
 ### 🛠 Workshop
 - **Docling quickstart**: print the public **Restful-Booker** API documentation (https://restful-booker.herokuapp.com/apidoc/) to PDF, convert it to structured Markdown and JSON with Docling, then write an anchor scanner over the result. ⏱ ≈ 2 h
-- **Course notebook "Grounding with Scores"**: transcribe the 14 practice APIs from https://automationexercise.com/api_list into a spreadsheet with deliberately loose endpoint names. Match them to the endpoints your scanner found, using deterministic scores, and send only the ambiguous ones to the LLM. ⏱ ≈ 1.5 h
+- **Course notebook "Grounding with Scores"** *(coming soon — see [notebooks/README.md](../notebooks/README.md))*: transcribe the 14 practice APIs from https://automationexercise.com/api_list into a spreadsheet with deliberately loose endpoint names. Match them to the endpoints your scanner found, using deterministic scores, and send only the ambiguous ones to the LLM. ⏱ ≈ 1.5 h
 
 ### 🧪 Lab 20: **Part D Integration Project, "Mini Forge"** (8–12 stages, your domain)
 

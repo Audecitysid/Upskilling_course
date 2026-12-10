@@ -1,6 +1,6 @@
 # Self-Assessment Guide: Reviewing Your Own Lab Code with an LLM
 
-This course is self-paced, So you grade yourself in two layers:
+This course is self-paced, so you grade yourself in two layers:
 
 1. **Deterministic checks**: tests, linters, and the lab's acceptance-criteria checklist. *These decide whether your lab is correct.*
 2. **An LLM rubric review**: a strict reviewer model checks quality, edge cases, design and security against a rubric. *This finds what tests miss. It is advice, not a grade.*
@@ -30,13 +30,14 @@ The protocol follows current evidence on LLM-based grading. Studies of LLM auto-
 
 | Step | What you do | Why |
 |---|---|---|
-| **1. Tick the acceptance checklist** | Go through the lab's *Acceptance criteria* yourself. Mark each item ✅ or ❌ with a one-line note. | It forces you to compare what you built with what was asked. |
-| **2. Prepare the input** | Remove secrets (API keys, `.env` content, tokens, internal URLs, personal data). Paste only the files the rubric needs. | Never send credentials to a third party. Free tiers may log your inputs. |
-| **3. Review with model A** | Open a **fresh chat** and use the prompt template below, with the lab-specific criteria filled in. | Rubric plus evidence plus no praise keeps the review honest. |
-| **4. Demand evidence** | Every finding must quote the line(s) it refers to. **Discard any finding without a quote.** | This filters out hallucinated bugs. |
-| **5. Cross-check with model B** | Run the same prompt with a different vendor, or in a second fresh chat with model A. Keep the findings both runs agree on, and investigate the disagreements yourself. | One run is noisy. Agreement between runs is a signal. |
-| **6. Verify before fixing** | Reproduce each finding with a test, an assertion or a print statement. Only then change the code. | Models can be confidently wrong. |
-| **7. Fix once and re-run** | Apply your fixes, then re-run the checklist and the review once more. | It confirms you didn't break something else. |
+| **1. Run the tests** | Run `pytest` and `ruff check .` (or the checks the lab names in its acceptance criteria). Record the pass/fail counts; fix any failures before going further. | Almost every lab's acceptance criteria start with passing tests. A review of a broken build wastes everyone's time. |
+| **2. Tick the acceptance checklist** | Go through the lab's *Acceptance criteria* yourself. Mark each item ✅ or ❌ with a one-line note. | It forces you to compare what you built with what was asked. |
+| **3. Prepare the input** | Remove secrets (API keys, `.env` content, tokens, internal URLs, personal data). Paste only the files the rubric needs. | Never send credentials to a third party. Free tiers may log your inputs. |
+| **4. Review with model A** | Open a **fresh chat** and use the prompt template below, with the lab-specific criteria filled in. | Rubric plus evidence plus no praise keeps the review honest. |
+| **5. Demand evidence** | Every finding must quote the line(s) it refers to. **Discard any finding without a quote.** | This filters out hallucinated bugs. |
+| **6. Cross-check with model B** | Run the same prompt with a different vendor, or in a second fresh chat with model A. Keep the findings both runs agree on, and investigate the disagreements yourself. | One run is noisy. Agreement between runs is a signal. |
+| **7. Verify before fixing** | Reproduce each finding with a test, an assertion or a print statement. Only then change the code. | Models can be confidently wrong. |
+| **8. Fix once and re-run** | Apply your fixes, then re-run the tests, the checklist and the review once more. | It confirms you didn't break something else. |
 
 ---
 
@@ -53,6 +54,9 @@ LAB GOAL:
 
 ACCEPTANCE CHECKLIST:
 <paste your ✅/❌ marks with one-line notes>
+
+TEST RESULTS:
+<paste your test and linter output, e.g., "42 passed, 0 failed; ruff: clean">
 
 RUBRIC — for EACH criterion answer PASS, FAIL or UNCLEAR.
 For every PASS or FAIL, quote the exact line(s) of code as evidence and give a one-sentence reason.
@@ -80,8 +84,8 @@ CODE:
 ## 4. Pitfalls to avoid
 
 - **Flattery.** Models like to say "great job". The "do not praise" rule, binary criteria and quoted evidence counter it.
-- **Hallucinated bugs or APIs.** Verify each finding by running something (step 6).
-- **Trusting a single run.** Use two runs or two models (step 5).
+- **Hallucinated bugs or APIs.** Verify each finding by running something (step 7).
+- **Trusting a single run.** Use two runs or two models (step 6).
 - **Secrets and privacy.** Never paste keys or company data. Use a local model if in doubt.
 - **Context limits.** Review one module at a time if the model truncates.
 - **Outsourcing the lab.** Use the LLM to *review*, not to *write*. You must be able to explain every line you submit.

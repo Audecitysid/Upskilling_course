@@ -17,13 +17,14 @@ Every chapter follows the same path:
 | **🧪 Lab** | Build something on your own from a specification: tasks, expected files and acceptance criteria. |
 | **🧩 Practice** | Short coding exercises on public platforms (Exercism, Codewars, HackerRank, Advent of Code and others), plus written design problems. |
 | **📝 Review** | A checklist of what you should now be able to do, plus a case-note discussion. |
-| **✅ Quiz** (⏱) | Check your knowledge with an external quiz and/or the course question bank. Pass mark: 18/20. |
+| **✅ Quiz** (⏱) | Check your knowledge with an external quiz and/or the course question bank. Pass mark: 90%. |
 
 **Times (⏱)** are given only for workshops and quizzes, and they are approximate. Go at your own pace.
 
 **Grading yourself.** There is no instructor grading. You assess every lab yourself:
-1. Tick the acceptance checklist.
-2. Have two LLMs review your code against a rubric.
+1. Run the tests and linters named in the lab's acceptance criteria.
+2. Tick the acceptance checklist.
+3. Have two LLMs review your code against a rubric.
 
 Follow the **[Self-Assessment Guide](./guides/self_assessment_guide.md)**. Free model options are listed there.
 
