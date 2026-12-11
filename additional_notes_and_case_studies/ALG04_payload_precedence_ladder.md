@@ -57,6 +57,6 @@ They are deduplicated and validated. No LLM is used for assertions.
 - Recording *provenance* (`source`) is what makes "synthesized" bodies safe. They can be flagged for human review.
 
 ## Exercises
-1. Implement `repair_json(text) -> dict | None` and test it on 50 broken samples (provided).
+1. Implement `repair_json(text) -> dict | None`. Write 50 broken samples yourself, covering every breakage type in this note (single quotes, trailing commas, `//` and `/* */` comments, smart quotes, code fences/BOM, truncated or unbalanced brackets) plus a few that cannot be repaired. Record the expected result for each (a dict, or `None`), and test against all 50.
 2. Add the ladder and report the distribution of sources.
 3. Property test: for any valid JSON `j`, `repair_json(dumps(j)) == j` (use Hypothesis).
